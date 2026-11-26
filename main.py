@@ -7,7 +7,7 @@ characters, not only white space. The entry is a single line.
 import os
 import sys
 
-ENTRY = "The 10,000m in a revolving door: athletes run for six hours and finish exactly where they started, and the judges call it a photo finish."
+ENTRY = "The 10,000m in a revolving door: athletes run for six hours and finish exactly where they started, which the judges call a photo finish."
 
 def main():
     text = ENTRY
